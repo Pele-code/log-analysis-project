@@ -1,0 +1,14 @@
+=== Authentication Failures ===
+Sat Aug  2 01:34:59 AM GMT 2025 ubuntu sshd[12345]: Failed password for invalid user testuser from 192.168.1.100 port 22 ssh2
+
+=== system errors ===
+2025-08-02T00:15:38.281893+00:00 daniel-VirtualBox postfix/local[66178]: warning: error looking up passwd info for alert_email: No such file or directory
+2025-08-02T00:15:38.285667+00:00 daniel-VirtualBox postfix/local[66178]: 5ED92478BB: to=<ALERT_EMAIL@daniel-VirtualBox.kstu.edu.gh>, orig_to=<ALERT_EMAIL>, relay=local, delay=545, delays=544/0.04/0/0.59, dsn=4.0.0, status=deferred (user lookup error)
+2025-08-02T00:19:18.688648+00:00 daniel-VirtualBox postfix/error[66204]: 9B93C49A9D: to=<buluyangagh@gmail.com>, relay=none, delay=0.07, delays=0.04/0.01/0/0.01, dsn=5.0.0, status=bounced (gmail.com)
+2025-08-02T00:20:37.790905+00:00 daniel-VirtualBox postfix/local[66206]: warning: error looking up passwd info for alert_email: No such file or directory
+2025-08-02T00:20:37.813711+00:00 daniel-VirtualBox postfix/local[66206]: 492494773B: to=<ALERT_EMAIL@daniel-VirtualBox.kstu.edu.gh>, orig_to=<ALERT_EMAIL>, relay=local, delay=1142, delays=1142/0/0/0.03, dsn=4.0.0, status=deferred (user lookup error)
+2025-08-02T00:25:37.916579+00:00 daniel-VirtualBox postfix/local[66565]: warning: error looking up passwd info for alert_email: No such file or directory
+2025-08-02T00:25:37.933565+00:00 daniel-VirtualBox postfix/local[66565]: 5ED92478BB: to=<ALERT_EMAIL@daniel-VirtualBox.kstu.edu.gh>, orig_to=<ALERT_EMAIL>, relay=local, delay=1145, delays=1145/0.04/0/0.02, dsn=4.0.0, status=deferred (user lookup error)
+2025-08-02T00:32:27.270090+00:00 daniel-VirtualBox tracker-miner-fs-3[67397]: (tracker-extract-3:67397): GLib-GIO-WARNING **: 00:32:27.267: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
+2025-08-02T00:41:52.672721+00:00 daniel-VirtualBox tracker-miner-fs-3[67506]: (tracker-extract-3:67506): GLib-GIO-WARNING **: 00:41:52.671: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
+2025-08-02T00:56:50.725267+00:00 daniel-VirtualBox tracker-miner-fs-3[67552]: (tracker-extract-3:67552): GLib-GIO-WARNING **: 00:56:50.724: Error creating IO channel for /proc/self/mountinfo: Invalid argument (g-io-error-quark, 13)
